@@ -64,8 +64,8 @@
 
 ### 🤖 AI developer tooling
 
-- **[myagents](https://github.com/RashadAnsari/myagents)**: one command gives Claude Code, Cursor and Codex shared memory, specialist reviewers, working rules and curated plugins
-- **[agent-memory](https://github.com/RashadAnsari/agent-memory)**: memory that persists across sessions for Claude Code, Cursor and Codex, as an MCP server with semantic search
+- **[myagents](https://github.com/RashadAnsari/myagents)**: one command sets up Claude Code, Cursor and Codex the same way, with the same plugins, skills, rules, hooks and memory. Rerun to update, uninstall cleanly
+- **[agent-memory](https://github.com/RashadAnsari/agent-memory)**: your coding agent learns while you work and remembers it next session. One local memory shared by Claude Code, Codex and Cursor, with no account or API key
 
 ### ⚙️ Infrastructure and libraries
 
